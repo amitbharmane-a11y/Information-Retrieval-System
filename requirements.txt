@@ -1,0 +1,9 @@
+python-dotenv
+google-generativeai
+langchain
+PyPDF2
+streamlit
+
+# NOTE: FAISS wheels are often unavailable on Windows via pip.
+# Install it with conda-forge instead:
+#   conda install -n genai -c conda-forge faiss-cpu

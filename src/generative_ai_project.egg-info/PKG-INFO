@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: generative-ai-project
+Version: 0.0.0
+Author: Hrishabh
+Author-email: hrishabh14122004@gmail.com
+Requires-Dist: python-dotenv
+Requires-Dist: google-generativeai
+Requires-Dist: langchain
+Requires-Dist: PyPDF2
+Requires-Dist: streamlit
